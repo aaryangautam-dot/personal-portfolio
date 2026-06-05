@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaryan Gautam — Full-Stack Developer & AI Integrator</title>
+  <meta name="description"
+    content="Aaryan Gautam — Full-Stack MERN Developer & AI Integrator. Building intelligent web applications with React, Node.js, MongoDB, and AI/ML integrations. AWS Certified Cloud Practitioner.">
+  <meta name="keywords"
+    content="Aaryan Gautam, Full-Stack Developer, MERN Stack, AI Integration, React, Node.js, Portfolio">
+  <meta name="author" content="Aaryan Gautam">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aaryan Gautam — Full-Stack Developer & AI Integrator">
+  <meta property="og:description"
+    content="Building intelligent, full-stack web apps that solve real-world problems. MERN Stack · AI Integration · Cloud.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aaryangautam.dev">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aaryan Gautam — Full-Stack Developer">
+  <meta name="twitter:description" content="Full-Stack MERN Developer & AI Integrator. Building intelligent web apps.">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aaryan Gautam",
+    "jobTitle": "Full-Stack MERN Developer & AI Integrator",
+    "url": "https://aaryangautam.dev",
+    "email": "aaryangautam291@gmail.com",
+    "sameAs": [
+      "https://github.com/aaryangautam-dot",
+      "https://linkedin.com/in/aaryan-gautam-628692326"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">aaryan<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <button class="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#github">GitHub</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <!-- Terminal -->
+      <div class="terminal reveal">
+        <div class="terminal-header">
+          <div class="terminal-dot red"></div>
+          <div class="terminal-dot yellow"></div>
+          <div class="terminal-dot green"></div>
+          <span class="terminal-title">aaryan@portfolio ~ bash</span>
+        </div>
+        <div class="terminal-body" id="terminal-lines">
+          <!-- Lines typed by JS -->
+        </div>
+      </div>
+
+      <h1 class="hero-tagline reveal reveal-delay-2">
+        I build <span class="gradient-text">intelligent web apps</span> that solve real-world problems.
+      </h1>
+
+      <p class="hero-description reveal reveal-delay-3">
+        Full-Stack MERN Developer & AI Integrator — crafting production-grade applications with React, Node.js,
+        and AI models like OpenAI & Google Gemini. AWS Certified Cloud Practitioner.
+      </p>
+
+      <div class="hero-ctas reveal reveal-delay-4">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+          View My Work
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg>
+          Get in Touch
+        </a>
+      </div>
+
+      <div class="hero-socials reveal reveal-delay-5">
+        <a href="https://github.com/aaryangautam-dot" target="_blank" rel="noopener" class="social-link"
+          aria-label="GitHub">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/aaryan-gautam-628692326" target="_blank" rel="noopener" class="social-link"
+          aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="mailto:aaryangautam2914@gmail.com" class="social-link" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section id="about">
+    <div class="section-label reveal">About</div>
+    <h2 class="section-title reveal">Why work with me?</h2>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="reveal reveal-delay-1">
+          I'm a <strong>Computer Applications graduate</strong> with a strong foundation in Data Structures, Algorithms,
+          and Software Development. I don't just write code — I <strong>engineer solutions</strong> that combine
+          full-stack expertise with cutting-edge AI integration.
+        </p>
+        <p class="reveal reveal-delay-2">
+          My approach is simple: understand the problem deeply, then build something that actually works in the real
+          world.
+          Whether it's an <strong>AI-powered internship simulator</strong>, an <strong>intelligent resume
+            builder</strong>,
+          or a <strong>text-to-image platform</strong> — I ship products, not just projects.
+        </p>
+        <p class="reveal reveal-delay-3">
+          I'm passionate about the intersection of <strong>web development and artificial intelligence</strong>.
+          With hands-on experience in the MERN stack, OpenAI & Gemini APIs, and DevOps tools like Docker, Jenkins & AWS
+          —
+          I bring both the vision and the execution.
+        </p>
+
+        <div class="about-highlights reveal reveal-delay-4">
+          <div class="highlight-card">
+            <div class="highlight-icon purple">🧠</div>
+            <div class="highlight-content">
+              <h4>AI-First Mindset</h4>
+              <p>Integrate OpenAI & Gemini APIs into real products, not just demos</p>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon green">⚡</div>
+            <div class="highlight-content">
+              <h4>Full-Stack Execution</h4>
+              <p>React + Node + MongoDB — from database to deployment</p>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon sky">☁️</div>
+            <div class="highlight-content">
+              <h4>AWS Certified</h4>
+              <p>Cloud Practitioner (CLF-C02) — production-grade infrastructure</p>
+            </div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon amber">🏆</div>
+            <div class="highlight-content">
+              <h4>Problem Solver</h4>
+              <p>100+ LeetCode problems solved, strong DSA foundation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="education-cards">
+          <div class="edu-card reveal reveal-delay-1">
+            <div class="edu-degree">Master of Computer Application (MCA)</div>
+            <div class="edu-school">KIET Group of Institutions, Muradnagar, UP</div>
+            <div class="edu-meta">
+              <span class="edu-date">2024 — 2026</span>
+              <span class="edu-grade">CGPA: 7.12</span>
+            </div>
+          </div>
+          <div class="edu-card reveal reveal-delay-2">
+            <div class="edu-degree">Bachelor of Computer Application (BCA)</div>
+            <div class="edu-school">Meerut Institute of Technology, Meerut, UP</div>
+            <div class="edu-meta">
+              <span class="edu-date">2021 — 2024</span>
+              <span class="edu-grade">72%</span>
+            </div>
+          </div>
+          <div class="edu-card reveal reveal-delay-3">
+            <div class="edu-degree">AWS Certified Cloud Practitioner</div>
+            <div class="edu-school">Amazon Web Services (CLF-C02)</div>
+            <div class="edu-meta">
+              <span class="edu-date">Issued April 2026</span>
+              <span class="edu-grade">Certified ✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <section id="skills">
+    <div class="section-label reveal">Skills</div>
+    <h2 class="section-title reveal">Tech Stack</h2>
+    <p class="section-subtitle reveal">Technologies I use to bring ideas to life — from frontend interfaces to backend
+      systems and cloud infrastructure.</p>
+
+    <div class="skills-categories">
+      <!-- Frontend -->
+      <div class="skill-category reveal">
+        <h3>
+          <span class="cat-icon" style="background: var(--accent-dim); color: var(--accent);">⚛</span>
+          Frontend
+        </h3>
+        <div class="skill-grid">
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#61DAFB">
+                <path
+                  d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.31 0-.592.068-.852.196-1.454.72-1.733 3.332-.723 6.727-.473.143-.923.304-1.342.476C2.246 9.68 1 11.094 1 12.222c0 1.157 1.344 2.624 3.5 3.606.43.196.895.37 1.383.524-.988 3.285-.671 5.792.766 6.505.258.127.562.194.89.194 1.36 0 3.144-.975 4.946-2.662 1.795 1.678 3.565 2.644 4.913 2.644.328 0 .63-.067.887-.194 1.458-.722 1.772-3.366.752-6.734.503-.161.98-.345 1.434-.556C22.656 14.846 24 13.379 24 12.222c0-1.13-1.246-2.545-3.187-3.488a14.063 14.063 0 0 0-1.395-.497c.993-3.349.672-5.867-.754-6.57a1.866 1.866 0 0 0-.882-.203zm-.07 1.372c.2 0 .36.033.497.095.78.386.997 2.27.255 5.082a17.95 17.95 0 0 0-2.44-.598 18.027 18.027 0 0 0-1.66-2.046c1.577-1.495 3.065-2.533 3.348-2.533zm-6.508.015c.27.003 1.754 1.04 3.314 2.526a18.37 18.37 0 0 0-1.64 2.028 18.13 18.13 0 0 0-2.472.597c-.754-2.845-.554-4.767.247-5.156.128-.063.277-.095.454-.095h.097zm-.092 5.18c.367-.634.764-1.25 1.19-1.845.536-.042 1.082-.063 1.636-.063.557 0 1.107.02 1.647.063.427.596.825 1.212 1.192 1.847.367.633.705 1.282 1.013 1.94a20.55 20.55 0 0 1-1.016 1.955 20.19 20.19 0 0 1-1.197 1.86c-.534.044-1.084.067-1.64.067-.558 0-1.11-.022-1.648-.066a19.38 19.38 0 0 1-1.2-1.861 19.38 19.38 0 0 1-1.008-1.94c.305-.66.64-1.31 1.003-1.943l.028-.014zm-1.677.805a20.3 20.3 0 0 0-.636 1.538c-.367-.115-.72-.24-1.056-.375 1.006-.411 2.04-.738 3.092-.977-.21-.345-.415-.697-.615-1.054l-.785.868zm7.207-1.222c-.206.35-.416.698-.632 1.04 1.068.243 2.108.575 3.083.985-.334.134-.684.258-1.048.373a19.97 19.97 0 0 0-.635-1.538l-.768-.86zM12 15.91c.385.495.787.966 1.207 1.41-.8.073-1.614.073-2.414 0 .42-.444.822-.916 1.207-1.41zm-5.577 1.585c.347.11.71.21 1.086.3a20.1 20.1 0 0 0 .95 2.283c-1.4-.753-2.447-1.705-2.447-2.287 0-.044.077-.184.411-.296zm11.155 0c.334.113.41.252.41.296 0 .578-1.04 1.525-2.43 2.278.334-.67.644-1.394.932-2.265.373-.09.732-.188 1.088-.31zM5.3 9.72c.366.127.72.262 1.058.399a20.07 20.07 0 0 0 .627 1.514l.775-.853c-1.048-.236-2.078-.56-3.046-.965.195-.058.39-.068.586-.096zm13.4 0c.195.027.39.037.585.095-.968.405-1.998.73-3.046.965l.776.854c.22-.502.43-1.005.628-1.515.337-.137.692-.272 1.057-.399zM5.897 5.24c.782-.385 1.894-.32 3.152.426a18.37 18.37 0 0 0-1.64 2.04 17.55 17.55 0 0 0-2.42.595c-.227-.785-.358-1.496-.39-2.113-.05-.948.127-1.557.461-1.722a1.26 1.26 0 0 1 .437-.11 1.3 1.3 0 0 1 .4-.116zM3.5 14.297c-.352-.16-.667-.33-.938-.51C1.634 13.14 1 12.468 1 12.222c0-.352.69-1.166 2.372-1.826.35-.137.726-.263 1.121-.377.257.884.57 1.792.939 2.713a19.89 19.89 0 0 0-.932 2.565zm17 0a19.89 19.89 0 0 0-.932-1.565c.369-.921.682-1.829.94-2.713.394.114.77.24 1.12.377C22.31 11.056 23 11.87 23 12.222c0 .246-.634.918-1.562 1.565-.271.18-.586.35-.938.51z" />
+              </svg>
+            </div>
+            <div class="skill-name">React.js</div>
+            <div class="skill-tooltip">Primary UI framework — hooks, context, custom components</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon" style="color: #E34F26; font-size: 28px;">
+              <svg viewBox="0 0 24 24" fill="#E34F26">
+                <path
+                  d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.07-.757.519-5.834L7.97 .414l.204 2.078 7.678.036-.118 1.415H6.116l.504 5.808h7.724l-.278 2.918-2.066.524-2.078-.526-.132-1.574H7.741l.271 3.157 4.026 1.117 3.98-1.103.557-5.906H8.531z" />
+              </svg>
+            </div>
+            <div class="skill-name">HTML5</div>
+            <div class="skill-tooltip">Semantic markup, accessibility, SEO-optimized</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#1572B6">
+                <path
+                  d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.002l5.355-1.12.926-9.694-.046-.488z" />
+              </svg>
+            </div>
+            <div class="skill-name">CSS3</div>
+            <div class="skill-tooltip">Flexbox, Grid, animations, responsive design</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#F7DF1E">
+                <path
+                  d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+              </svg>
+            </div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-tooltip">ES6+, async/await, DOM manipulation</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#06B6D4">
+                <path
+                  d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C7.666,17.818,9.027,19.2,12.001,19.2c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" />
+              </svg>
+            </div>
+            <div class="skill-name">Tailwind CSS</div>
+            <div class="skill-tooltip">Utility-first, rapid UI development</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="skill-category reveal reveal-delay-1">
+        <h3>
+          <span class="cat-icon" style="background: var(--accent2-dim); color: var(--accent2);">⚙</span>
+          Backend
+        </h3>
+        <div class="skill-grid">
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#339933">
+                <path
+                  d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0 l8.795-5.076c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072 c-0.081-0.047-0.189-0.047-0.271,0L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.136,0.235 l2.409,1.392c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253 v10.021c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z" />
+              </svg>
+            </div>
+            <div class="skill-name">Node.js</div>
+            <div class="skill-tooltip">Server-side JS, REST APIs, middleware</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#888888">
+                <path
+                  d="M24 18.588a1.529 1.529 0 01-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 01-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 011.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 011.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 000 .994l4.804 6.412zM.002 11.576l.42-2.075c1.154-4.103 5.858-5.81 9.094-3.27 1.895 1.489 2.368 3.597 2.275 5.973H1.116C.943 16.447 4.005 19.009 7.92 17.7a4.078 4.078 0 002.582-2.876c.207-.666.548-.78 1.174-.588a5.417 5.417 0 01-2.589 3.957 6.272 6.272 0 01-7.306-.933 6.575 6.575 0 01-1.64-3.858c0-.235-.08-.455-.134-.666A88.33 88.33 0 010 11.577zm1.127-.286h9.654c-.042-3.368-2.058-5.58-4.956-5.58-3.074 0-4.59 2.32-4.698 5.58z" />
+              </svg>
+            </div>
+            <div class="skill-name">Express.js</div>
+            <div class="skill-tooltip">RESTful API routing, middleware patterns</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#47A248">
+                <path
+                  d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-.317.243-.654.395-1.009.95-2.22 2.873-4.098 4.407-5.436z M11.91 24a73.49 73.49 0 01-.33-2.862c1.246.655 3.87-.296 4.34-3.756.223-1.625-.478-3.226-1.544-4.684-.298-.408-.647-.853-1.037-1.343C11.91 14.137 10.72 18.245 11.91 24z" />
+              </svg>
+            </div>
+            <div class="skill-name">MongoDB</div>
+            <div class="skill-tooltip">NoSQL, Mongoose, aggregation pipelines</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon" style="font-size: 24px; color: var(--text-secondary);">SQL</div>
+            <div class="skill-name">SQL</div>
+            <div class="skill-tooltip">Relational databases, queries, joins</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon" style="font-size: 22px;">🔌</div>
+            <div class="skill-name">REST APIs</div>
+            <div class="skill-tooltip">Design, documentation, integration</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & Tools -->
+      <div class="skill-category reveal reveal-delay-2">
+        <h3>
+          <span class="cat-icon" style="background: var(--accent3-dim); color: var(--accent3);">🤖</span>
+          AI & Cloud
+        </h3>
+        <div class="skill-grid">
+          <div class="skill-item">
+            <div class="skill-icon" style="font-size: 24px;">🧠</div>
+            <div class="skill-name">OpenAI API</div>
+            <div class="skill-tooltip">GPT integration, prompt engineering, AI features</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon" style="font-size: 24px;">✨</div>
+            <div class="skill-name">Google Gemini</div>
+            <div class="skill-tooltip">Gemini AI API for content generation</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#FF9900">
+                <path
+                  d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 01-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 01-.287-.375 6.18 6.18 0 01-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.296.072-.583.16-.863.272a2.287 2.287 0 01-.28.104.488.488 0 01-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 01.224-.167c.28-.144.616-.264 1.01-.36a4.84 4.84 0 011.244-.152c.946 0 1.637.215 2.075.647.43.432.65 1.085.65 1.955v2.575zM4.26 12.9c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 00-.735-.136 6.02 6.02 0 00-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.558.808c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L8.702 6.39c-.048-.16-.072-.263-.072-.312 0-.127.064-.199.191-.199h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 01.32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 01.311-.08h.743c.128 0 .2.064.2.199 0 .04-.009.08-.017.128a1.137 1.137 0 01-.056.191l-1.924 6.927c-.048.16-.104.263-.168.311a.51.51 0 01-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.271-.15.327-.064.056-.176.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 01-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 00.415-.758.777.777 0 00-.215-.559c-.144-.151-.415-.287-.806-.399l-1.157-.36c-.583-.183-1.014-.454-1.277-.806a1.903 1.903 0 01-.399-1.164c0-.335.073-.63.216-.886.144-.255.336-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.176 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 01.24.2.43.43 0 01.071.263v.375c0 .168-.064.256-.184.256a.83.83 0 01-.303-.096 3.652 3.652 0 00-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.16.152.454.304.878.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167z" />
+              </svg>
+            </div>
+            <div class="skill-name">AWS</div>
+            <div class="skill-tooltip">Certified Cloud Practitioner, EC2, S3</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#2496ED">
+                <path
+                  d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.186m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.186.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.186.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.186.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.186.186 0 00-.185-.186H5.136a.186.186 0 00-.186.185v1.888c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.186.186 0 00-.184-.186H2.216a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m16.144 0h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.186.186 0 00-.186.185v1.888c0 .102.084.185.186.185M8.1 11.078h2.12a.186.186 0 00.184-.185V9.006a.185.185 0 00-.184-.186H8.1a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185" />
+              </svg>
+            </div>
+            <div class="skill-name">Docker</div>
+            <div class="skill-tooltip">Containerization, multi-stage builds</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#D24939">
+                <path
+                  d="M11.5 6.5c0-2.49 2.01-4.5 4.5-4.5s4.5 2.01 4.5 4.5-2.01 4.5-4.5 4.5-4.5-2.01-4.5-4.5zm-7 11c0-2.49 2.01-4.5 4.5-4.5s4.5 2.01 4.5 4.5-2.01 4.5-4.5 4.5-4.5-2.01-4.5-4.5z" />
+              </svg>
+            </div>
+            <div class="skill-name">Jenkins</div>
+            <div class="skill-tooltip">CI/CD pipelines, automated builds</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="#F05032">
+                <path
+                  d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.66 2.66c.645-.222 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.72.719-1.886.719-2.605 0-.538-.536-.656-1.342-.354-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.713.721-1.88.721-2.593 0-.713-.717-.713-1.879 0-2.6.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.66-1.347-.348-2.005L7.666 3.685.452 10.896c-.601.603-.601 1.585 0 2.188l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.601-.603.601-1.582-.002-2.187" />
+              </svg>
+            </div>
+            <div class="skill-name">Git / GitHub</div>
+            <div class="skill-tooltip">Version control, branching, collaboration</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon" style="font-size: 24px;">🐧</div>
+            <div class="skill-name">Linux</div>
+            <div class="skill-tooltip">CLI, shell scripting, server management</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-icon" style="font-size: 22px; color: #659AD2;">C++</div>
+            <div class="skill-name">C++</div>
+            <div class="skill-tooltip">DSA, competitive programming, OOP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROJECTS ═══════════ -->
+  <section id="projects">
+    <div class="section-label reveal">Projects</div>
+    <h2 class="section-title reveal">Featured Work</h2>
+    <p class="section-subtitle reveal">Real-world applications — not tutorials. Each project solves a genuine problem
+      with production-grade code.</p>
+
+    <div class="projects-grid">
+      <!-- InternSim -->
+      <div class="project-card featured reveal reveal-delay-1">
+        <span class="featured-badge">★ Featured</span>
+        <div class="project-preview">
+          <div class="project-preview-graphic">
+            <span class="project-preview-icon">🎯</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-tech">
+            <span class="tech-pill">React.js</span>
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">OpenAI API</span>
+            <span class="tech-pill">Monaco Editor</span>
+          </div>
+          <h3 class="project-title">InternSim — AI Internship Simulation</h3>
+          <div class="project-date">April 2026 — Present</div>
+          <p class="project-description">
+            An interactive web platform simulating a professional software environment. AI-powered manager assigns
+            tasks,
+            reviews code, and delivers real-time workplace feedback with a gamified progression system.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/aaryangautam-dot" target="_blank" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+              GitHub
+            </a>
+            <button class="view-case-study" data-project="internsim">Case Study →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Resume Builder -->
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-preview">
+          <div class="project-preview-graphic">
+            <span class="project-preview-icon">📄</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-tech">
+            <span class="tech-pill">MERN Stack</span>
+            <span class="tech-pill">Tailwind CSS</span>
+            <span class="tech-pill">Google Gemini AI</span>
+            <span class="tech-pill">ImageKit</span>
+          </div>
+          <h3 class="project-title">AI Resume Builder</h3>
+          <div class="project-date">January 2026 — April 2026</div>
+          <p class="project-description">
+            A full-stack application integrating Google Gemini AI to automate resume creation. Features responsive
+            mobile-first UI,
+            intelligent description generation, live preview, and scalable MongoDB storage.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/aaryangautam-dot" target="_blank" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+              GitHub
+            </a>
+            <button class="view-case-study" data-project="resumebuilder">Case Study →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagify -->
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-preview">
+          <div class="project-preview-graphic">
+            <span class="project-preview-icon">🎨</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-tech">
+            <span class="tech-pill">MERN Stack</span>
+            <span class="tech-pill">React.js</span>
+            <span class="tech-pill">Tailwind CSS</span>
+            <span class="tech-pill">Clipdrop API</span>
+          </div>
+          <h3 class="project-title">Imagify — Text to Image Generator</h3>
+          <div class="project-date">August 2025 — December 2025</div>
+          <p class="project-description">
+            A full-stack MERN application leveraging the Clipdrop API to transform text prompts into high-quality
+            images.
+            Features secure authentication, private galleries, and optimized high-performance RESTful APIs.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/aaryangautam-dot" target="_blank" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+              GitHub
+            </a>
+            <button class="view-case-study" data-project="imagify">Case Study →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="project-modal">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <h2 id="modal-title"></h2>
+      <div class="modal-section">
+        <h4>The Problem</h4>
+        <p id="modal-problem"></p>
+      </div>
+      <div class="modal-section">
+        <h4>My Approach</h4>
+        <p id="modal-approach"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Challenges & Solutions</h4>
+        <ul id="modal-challenges"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>Outcome</h4>
+        <p id="modal-outcome"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ EXPERIENCE / TIMELINE ═══════════ -->
+  <section id="experience">
+    <div class="section-label reveal">Experience</div>
+    <h2 class="section-title reveal">Journey So Far</h2>
+    <p class="section-subtitle reveal">From building foundations to shipping real products — a timeline of growth and
+      continuous learning.</p>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">April 2026 — Present</div>
+          <div class="timeline-title">Building InternSim</div>
+          <div class="timeline-company">Personal Project — AI Internship Simulation Platform</div>
+          <ul class="timeline-description">
+            <li>Developed an interactive platform simulating professional software environments</li>
+            <li>Engineered AI-powered manager using OpenAI API for task assignment & code review</li>
+            <li>Integrated Monaco Editor for seamless in-app code submission</li>
+            <li>Built gamified progression system with XP, roles & achievement tracking</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">April 2026</div>
+          <div class="timeline-title">AWS Certified Cloud Practitioner</div>
+          <div class="timeline-company">Amazon Web Services — CLF-C02</div>
+          <ul class="timeline-description">
+            <li>Achieved AWS Cloud Practitioner certification demonstrating cloud fundamentals</li>
+            <li>Hands-on experience with EC2, S3, IAM, and core AWS services</li>
+            <li>Understanding of cloud architecture, security, and pricing models</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2024 — 2026</div>
+          <div class="timeline-title">Master of Computer Application (MCA)</div>
+          <div class="timeline-company">KIET Group of Institutions, Muradnagar, UP</div>
+          <ul class="timeline-description">
+            <li>Pursuing MCA with focus on advanced software development & AI</li>
+            <li>Current CGPA: 7.12</li>
+            <li>Built multiple full-stack projects integrating AI/ML models</li>
+            <li>Solved 100+ problems on LeetCode, strengthening DSA skills</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-3">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2021 — 2024</div>
+          <div class="timeline-title">Bachelor of Computer Application (BCA)</div>
+          <div class="timeline-company">Meerut Institute of Technology, Meerut, UP</div>
+          <ul class="timeline-description">
+            <li>Completed BCA with 72% aggregate, building strong CS fundamentals</li>
+            <li>Learned core programming — C++, Java, JavaScript, SQL</li>
+            <li>Completed Virtual Internship as Java Trainee at Codetech IT Solutions</li>
+            <li>Developed foundation in Data Structures, Algorithms, and OOP</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ GITHUB STATS ═══════════ -->
+  <section id="github">
+    <div class="section-label reveal">GitHub</div>
+    <h2 class="section-title reveal">Open Source & Activity</h2>
+    <p class="section-subtitle reveal">Real-time stats from my GitHub profile — because active builders stand out.</p>
+
+    <div class="github-grid" id="github-stats">
+      <!-- Populated by JS -->
+      <div class="github-stat-card">
+        <div class="skeleton" style="height:40px;width:60px;margin:0 auto 8px"></div>
+        <div class="skeleton" style="height:14px;width:80px;margin:0 auto"></div>
+      </div>
+      <div class="github-stat-card">
+        <div class="skeleton" style="height:40px;width:60px;margin:0 auto 8px"></div>
+        <div class="skeleton" style="height:14px;width:80px;margin:0 auto"></div>
+      </div>
+      <div class="github-stat-card">
+        <div class="skeleton" style="height:40px;width:60px;margin:0 auto 8px"></div>
+        <div class="skeleton" style="height:14px;width:80px;margin:0 auto"></div>
+      </div>
+      <div class="github-stat-card">
+        <div class="skeleton" style="height:40px;width:60px;margin:0 auto 8px"></div>
+        <div class="skeleton" style="height:14px;width:80px;margin:0 auto"></div>
+      </div>
+    </div>
+
+    <div class="github-languages" id="github-languages">
+      <!-- Populated by JS -->
+      <h4>Top Languages</h4>
+      <div class="lang-list">
+        <div class="lang-item"><span class="lang-name"><span class="skeleton"
+              style="display:inline-block;height:14px;width:70px"></span></span>
+          <div class="lang-bar-bg">
+            <div class="lang-bar skeleton" style="width:60%"></div>
+          </div><span class="lang-percent"><span class="skeleton"
+              style="display:inline-block;height:14px;width:30px"></span></span>
+        </div>
+        <div class="lang-item"><span class="lang-name"><span class="skeleton"
+              style="display:inline-block;height:14px;width:50px"></span></span>
+          <div class="lang-bar-bg">
+            <div class="lang-bar skeleton" style="width:40%"></div>
+          </div><span class="lang-percent"><span class="skeleton"
+              style="display:inline-block;height:14px;width:30px"></span></span>
+        </div>
+        <div class="lang-item"><span class="lang-name"><span class="skeleton"
+              style="display:inline-block;height:14px;width:40px"></span></span>
+          <div class="lang-bar-bg">
+            <div class="lang-bar skeleton" style="width:25%"></div>
+          </div><span class="lang-percent"><span class="skeleton"
+              style="display:inline-block;height:14px;width:30px"></span></span>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 24px;" class="reveal">
+      <a href="https://github.com/aaryangautam-dot" target="_blank" class="btn btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+        </svg>
+        View Full Profile
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact">
+    <div class="section-label reveal">Contact</div>
+    <h2 class="section-title reveal">Let's Connect</h2>
+    <p class="section-subtitle reveal">Have an opportunity, a project idea, or just want to say hi? Drop me a message.
+    </p>
+
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <h3>Get in touch</h3>
+        <p>I'm currently open to full-time opportunities, freelance projects, and exciting collaborations. Let's build
+          something great together.</p>
+
+        <div class="contact-links">
+          <a href="mailto:aaryangautam291@gmail.com" class="contact-link-item">
+            <div class="icon">📧</div>
+            <span>aaryangautam291@gmail.com</span>
+          </a>
+          <a href="tel:+918171113648" class="contact-link-item">
+            <div class="icon">📱</div>
+            <span>+91 8171113648</span>
+          </a>
+          <a href="https://linkedin.com/in/aaryan-gautam-628692326" target="_blank" class="contact-link-item">
+            <div class="icon">💼</div>
+            <span>LinkedIn Profile</span>
+          </a>
+          <a href="https://github.com/aaryangautam-dot" target="_blank" class="contact-link-item">
+            <div class="icon">🐙</div>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="chat-form reveal reveal-delay-2">
+        <div class="chat-header">
+          <div class="chat-avatar">AG</div>
+          <div>
+            <div class="chat-header-text">Chat with Aaryan</div>
+            <div class="chat-status">● Online</div>
+          </div>
+        </div>
+        <div class="chat-body" id="chat-body">
+          <!-- Messages populated by JS -->
+        </div>
+        <div class="chat-input-area" id="chat-input-area">
+          <input type="text" class="chat-input" id="chat-input" placeholder="Type your name..." autocomplete="off">
+          <button class="chat-send" id="chat-send" aria-label="Send message">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="https://github.com/aaryangautam-dot" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/aaryan-gautam-628692326" target="_blank">LinkedIn</a>
+        <a href="mailto:aaryangautam291@gmail.com">Email</a>
+      </div>
+      <p class="footer-text">
+        Built with ❤️ by <span>Aaryan Gautam</span> — © <span id="current-year"></span>
+      </p>
+      <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>
